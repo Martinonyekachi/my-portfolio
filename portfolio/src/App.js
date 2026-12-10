@@ -278,16 +278,6 @@ function App() {
               <span><i>03</i> Always learning</span>
             </div>
           </div>
-
-          <div className="hero-visual">
-            <div className="visual-orbit visual-orbit--one" />
-            <div className="visual-orbit visual-orbit--two" />
-            <span className="visual-cross visual-cross--one">+</span>
-            <span className="visual-cross visual-cross--two">+</span>
-            <div className="visual-coordinate">09° 04′ N<br />07° 29′ E</div>
-            <div className="visual-label"><span className="visual-label-dot" /> ELECTRICAL ENGINEER<br />&amp; WEB DEVELOPER</div>
-            <span className="visual-index">FIG. 01 — PROFILE</span>
-          </div>
         </section>
 
         <div className="principle-strip" aria-label="Professional focus">
