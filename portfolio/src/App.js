@@ -284,10 +284,6 @@ function App() {
             <div className="visual-orbit visual-orbit--two" />
             <span className="visual-cross visual-cross--one">+</span>
             <span className="visual-cross visual-cross--two">+</span>
-            <div className="profile-placeholder" role="img" aria-label="Placeholder for a professional profile photograph">
-              <div className="profile-initials">MO</div>
-              <span className="profile-caption">ADD YOUR PHOTO</span>
-            </div>
             <div className="visual-coordinate">09° 04′ N<br />07° 29′ E</div>
             <div className="visual-label"><span className="visual-label-dot" /> ELECTRICAL ENGINEER<br />&amp; WEB DEVELOPER</div>
             <span className="visual-index">FIG. 01 — PROFILE</span>
